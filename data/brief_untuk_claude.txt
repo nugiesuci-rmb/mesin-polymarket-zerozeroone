@@ -1,36 +1,37 @@
 Analisis kandidat Polymarket berikut. Untuk tiap market beri estimasi probabilitas
 kamu, selisih dengan harga pasar, keyakinan (rendah/sedang/tinggi), dan alasan singkat.
 
-- Another Fed rate hike in 2026? | harga: Yes 99% / No 1% | tutup 7 hari | likuiditas $141,770 | https://polymarket.com/event/another-fed-rate-hike-in-2026
-- Will Bitcoin dip to $40,000 by December 31, 2026? | harga: Yes 6% / No 94% | tutup 29 hari | likuiditas $126,323 | https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027
-- Jensen Huang announced resignation or removal again by December 31, 2026? | harga: Yes 5% / No 95% | tutup 29 hari | likuiditas $105,494 | https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt
-- Will James Talarico be TIME Person of the Year 2026? | harga: Yes 25% / No 75% | tutup 28 hari | likuiditas $100,089 | https://polymarket.com/event/time-person-of-the-year-2026
-- US announces end of Iranian blockade by December 31, 2026? | harga: Yes 8% / No 92% | tutup 29 hari | likuiditas $103,892 | https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080
-- AI lab announces P vs NP solution in 2026? | harga: Yes 6% / No 94% | tutup 29 hari | likuiditas $106,532 | https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026
-- Israel x Iran ceasefire continues through December 15? | harga: Yes 88% / No 12% | tutup 13 hari | likuiditas $87,544 | https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963
-- Will Nicolás Maduro be the leader of Venezuela end of 2026? | harga: Yes 92% / No 8% | tutup 29 hari | likuiditas $90,183 | https://polymarket.com/event/venezuela-leader-end-of-2026
-- AI bubble burst in 2026? | harga: Yes 13% / No 87% | tutup 29 hari | likuiditas $47,332 | https://polymarket.com/event/ai-bubble-burst-by
-- Marco Rubio out as Secretary of State by December 31, 2026? | harga: Yes 6% / No 94% | tutup 29 hari | likuiditas $68,373 | https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt
+- Another Fed rate hike in 2026? | harga: Yes 99% / No 1% | tutup 6 hari | likuiditas $220,156 | https://polymarket.com/event/another-fed-rate-hike-in-2026
+- Will the Fed increase interest rates by 25 bps after the December 2026 meeting? | harga: Yes 95% / No 5% | tutup 6 hari | likuiditas $680,309 | https://polymarket.com/event/fed-decision-in-december-20260729232808632
+- Will Bitcoin dip to $45,000 by December 31, 2026? | harga: Yes 31% / No 69% | tutup 28 hari | likuiditas $138,727 | https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027
+- Will Donald Trump be TIME Person of the Year 2026? | harga: Yes 7% / No 93% | tutup 27 hari | likuiditas $111,133 | https://polymarket.com/event/time-person-of-the-year-2026
+- US announces end of Iranian blockade by December 31, 2026? | harga: Yes 7% / No 93% | tutup 28 hari | likuiditas $104,515 | https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080
+- Will Nicolás Maduro be the leader of Venezuela end of 2026? | harga: Yes 93% / No 7% | tutup 28 hari | likuiditas $85,123 | https://polymarket.com/event/venezuela-leader-end-of-2026
+- Will the average Ornn B300 rental price in December 2026 be above $12.00? | harga: Yes 18% / No 82% | tutup 28 hari | likuiditas $87,725 | https://polymarket.com/event/b300-average-rental-price-in-december-2026
+- Israel x Iran ceasefire continues through December 31? | harga: Yes 78% / No 22% | tutup 28 hari | likuiditas $172,912 | https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963
+- AI bubble burst in 2026? | harga: Yes 12% / No 88% | tutup 28 hari | likuiditas $39,532 | https://polymarket.com/event/ai-bubble-burst-by
+- Marco Rubio out as Secretary of State by December 31, 2026? | harga: Yes 7% / No 93% | tutup 28 hari | likuiditas $112,779 | https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt
 
 ===== POSISI SIMULASI SAAT INI (kirim juga ini ke Claude) =====
-- [baseline-favorit/B-1] Will Benjamin Netanyahu be the next Prime Minister of Israel? | beli No @ 67.5c | masuk 02 Oct 21:29 WIB | kini 81.0c | P/L +$2.01
-- [baseline-favorit/B-1] Will Gadi Eizenkot be the next Prime Minister of Israel? | beli No @ 54.4c | masuk 02 Oct 21:29 WIB | kini 22.9c | P/L -$5.80
-- [fade-favorit/F-329e93] Will Naftali Bennett be the next Prime Minister of Israel? | beli Yes @ 12.5c | masuk 10 Oct 12:43 WIB | kini 2.5c | P/L -$8.04
+- [baseline-favorit/B-1] Will Benjamin Netanyahu be the next Prime Minister of Israel? | beli No @ 67.5c | masuk 02 Oct 21:29 WIB | kini 87.9c | P/L +$3.03
+- [baseline-favorit/B-1] Will Gadi Eizenkot be the next Prime Minister of Israel? | beli No @ 54.4c | masuk 02 Oct 21:29 WIB | kini 15.4c | P/L -$7.17
+- [fade-favorit/F-329e93] Will Naftali Bennett be the next Prime Minister of Israel? | beli Yes @ 12.5c | masuk 10 Oct 12:43 WIB | kini 0.4c | P/L -$9.72
 - [fade-favorit/F-329e93] Will Aleksandar Vučić be the next Prime Minister of Serbia? | beli No @ 31.7c | masuk 13 Oct 07:56 WIB | kini 98.9c | P/L +$21.18
 - [yes-premium/Y-528f27] Will Aleksandar Vučić be the next Prime Minister of Serbia? | beli No @ 32.9c | masuk 15 Oct 20:00 WIB | kini 98.9c | P/L +$20.09
-- [yes-premium/Y-528f27] Will Gadi Eizenkot be the next Prime Minister of Israel? | beli No @ 53.5c | masuk 15 Oct 20:00 WIB | kini 22.9c | P/L -$5.73
-- [claude-A/A-1] US announces end of Iranian blockade by December 31, 2026? | beli No @ 61.4c | masuk 03 Nov 08:34 WIB | kini 92.5c | P/L +$5.06
-- [baseline-favorit/B-1] Will Pedro Sánchez be the next Prime Minister of Spain? | beli No @ 89.8c | masuk 07 Nov 08:29 WIB | kini 99.7c | P/L +$1.09
-- [baseline-favorit/B-1] Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | beli No @ 90.0c | masuk 11 Nov 08:32 WIB | kini 96.5c | P/L +$0.71
-- [baseline-favorit/B-1] Will Bitcoin dip to $45,000 by December 31, 2026? | beli No @ 93.3c | masuk 15 Nov 13:55 WIB | kini 90.0c | P/L -$0.35
-- [fade-favorit/F-18b198] Will Pedro Sánchez be the next Prime Minister of Spain? | beli Yes @ 15.2c | masuk 16 Nov 14:00 WIB | kini 0.4c | P/L -$9.77
-- [fade-favorit/F-18b198] US x Iran Effective Ceasefire by November 22? | beli No @ 29.5c | masuk 17 Nov 15:16 WIB | kini 84.2c | P/L +$18.56
-- [baseline-favorit/B-1] US x Iran Effective Ceasefire by November 22? | beli No @ 62.5c | masuk 18 Nov 14:49 WIB | kini 84.2c | P/L +$3.48
-- [baseline-favorit/B-1] Another Fed rate hike in 2026? | beli Yes @ 92.2c | masuk 21 Nov 14:32 WIB | kini 99.0c | P/L +$0.73
-- [fade-favorit/F-18b198] Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections? | beli Yes @ 23.5c | masuk 22 Nov 14:13 WIB | kini 7.2c | P/L -$6.94
-- [baseline-favorit/B-1] Israel x Iran ceasefire continues through December 15? | beli Yes @ 89.5c | masuk 29 Nov 14:48 WIB | kini 88.5c | P/L -$0.11
-- [baseline-favorit/B-1] Will Donald Trump be TIME Person of the Year 2026? | beli No @ 94.3c | masuk 01 Dec 23:24 WIB | kini 94.0c | P/L -$0.03
-- [fade-favorit/F-18b198] Will FURIA Win the PGL Major Singapore 2026? | beli Yes @ 18.5c | masuk 01 Dec 23:24 WIB | kini 17.5c | P/L -$0.54
-- [baseline-favorit/B-1] Jensen Huang announced resignation or removal again by December 31, 2026? | beli No @ 95.5c | masuk 03 Dec 04:50 WIB | kini 94.5c | P/L -$0.10
-- [fade-favorit/F-18b198] Israel x Iran ceasefire continues through December 15? | beli No @ 13.5c | masuk 03 Dec 04:50 WIB | kini 11.5c | P/L -$1.48
+- [yes-premium/Y-528f27] Will Gadi Eizenkot be the next Prime Minister of Israel? | beli No @ 53.5c | masuk 15 Oct 20:00 WIB | kini 15.4c | P/L -$7.12
+- [claude-A/A-1] US announces end of Iranian blockade by December 31, 2026? | beli No @ 61.4c | masuk 03 Nov 08:34 WIB | kini 93.0c | P/L +$5.14
+- [baseline-favorit/B-1] Will Pedro Sánchez be the next Prime Minister of Spain? | beli No @ 89.8c | masuk 07 Nov 08:29 WIB | kini 99.6c | P/L +$1.08
+- [baseline-favorit/B-1] Will the Fed increase interest rates by 50+ bps after the December 2026 meeting? | beli No @ 90.0c | masuk 11 Nov 08:32 WIB | kini 95.5c | P/L +$0.61
+- [baseline-favorit/B-1] Will Bitcoin dip to $45,000 by December 31, 2026? | beli No @ 93.3c | masuk 15 Nov 13:55 WIB | kini 69.5c | P/L -$2.55
+- [fade-favorit/F-18b198] Will Pedro Sánchez be the next Prime Minister of Spain? | beli Yes @ 15.2c | masuk 16 Nov 14:00 WIB | kini 0.4c | P/L -$9.70
+- [fade-favorit/F-18b198] US x Iran Effective Ceasefire by November 22? | beli No @ 29.5c | masuk 17 Nov 15:16 WIB | kini 82.6c | P/L +$18.00
+- [baseline-favorit/B-1] US x Iran Effective Ceasefire by November 22? | beli No @ 62.5c | masuk 18 Nov 14:49 WIB | kini 82.6c | P/L +$3.22
+- [baseline-favorit/B-1] Another Fed rate hike in 2026? | beli Yes @ 92.2c | masuk 21 Nov 14:32 WIB | kini 98.6c | P/L +$0.69
+- [fade-favorit/F-18b198] Will the Democratic Progressive Party (DPP) win the most head of local government elections in the 2026 Taiwan local elections? | beli Yes @ 23.5c | masuk 22 Nov 14:13 WIB | kini 6.7c | P/L -$7.15
+- [baseline-favorit/B-1] Israel x Iran ceasefire continues through December 15? | beli Yes @ 89.5c | masuk 29 Nov 14:48 WIB | kini 89.5c | P/L +$0.00
+- [baseline-favorit/B-1] Will Donald Trump be TIME Person of the Year 2026? | beli No @ 94.3c | masuk 01 Dec 23:24 WIB | kini 92.8c | P/L -$0.16
+- [fade-favorit/F-18b198] Will FURIA Win the PGL Major Singapore 2026? | beli Yes @ 18.5c | masuk 01 Dec 23:24 WIB | kini 20.5c | P/L +$1.08
+- [baseline-favorit/B-1] Jensen Huang announced resignation or removal again by December 31, 2026? | beli No @ 95.5c | masuk 03 Dec 04:50 WIB | kini 85.7c | P/L -$1.03
+- [fade-favorit/F-18b198] Israel x Iran ceasefire continues through December 15? | beli No @ 13.5c | masuk 03 Dec 04:50 WIB | kini 10.5c | P/L -$2.22
+- [fade-favorit/F-18b198] Will Bitcoin dip to $48,000 November 30-December 6? | beli Yes @ 25.2c | masuk 04 Dec 08:19 WIB | kini 23.2c | P/L -$0.79
 Selesai: 77 posisi, menang 33.
