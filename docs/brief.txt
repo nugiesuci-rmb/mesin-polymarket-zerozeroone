@@ -2,33 +2,32 @@ Analisis kandidat Polymarket berikut. Untuk tiap market beri estimasi probabilit
 kamu, selisih dengan harga pasar, keyakinan (rendah/sedang/tinggi), dan alasan singkat.
 
 - Another Fed rate hike in 2026? | harga: Yes 100% / No 0% | tutup -6 hari | likuiditas $0 | https://polymarket.com/event/another-fed-rate-hike-in-2026
-- Will Bitcoin dip to $40,000 by December 31, 2026? | harga: Yes 37% / No 63% | tutup 16 hari | likuiditas $107,076 | https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027
-- Will Avengers: Doomsday be the top grossing movie of 2026? | harga: Yes 11% / No 89% | tutup 23 hari | likuiditas $128,253 | https://polymarket.com/event/highest-grossing-movie-in-2026
-- Will Bitcoin reach $60,000 in December? | harga: Yes 5% / No 95% | tutup 16 hari | likuiditas $101,966 | https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026
-- Will Nicolás Maduro be the leader of Venezuela end of 2026? | harga: Yes 85% / No 15% | tutup 16 hari | likuiditas $105,931 | https://polymarket.com/event/venezuela-leader-end-of-2026
-- Miguel Díaz-Canel out as leader of Cuba by December 31? | harga: Yes 6% / No 94% | tutup 16 hari | likuiditas $71,521 | https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30
-- Russia military action against an EU country by December 31, 2026? | harga: Yes 5% / No 95% | tutup 16 hari | likuiditas $221,553 | https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt
-- Israel x Iran ceasefire continues through December 31? | harga: Yes 90% / No 10% | tutup 16 hari | likuiditas $66,138 | https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963
-- Will the average Ornn B300 rental price in December 2026 be above $11.00? | harga: Yes 14% / No 86% | tutup 16 hari | likuiditas $39,862 | https://polymarket.com/event/b300-average-rental-price-in-december-2026
-- Will Ethereum dip to $1,000 by December 31, 2026? | harga: Yes 10% / No 90% | tutup 16 hari | likuiditas $73,318 | https://polymarket.com/event/what-price-will-ethereum-hit-before-2027
+- Will Bitcoin dip to $35,000 by December 31, 2026? | harga: Yes 21% / No 79% | tutup 16 hari | likuiditas $157,729 | https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027
+- Will Nicolás Maduro be the leader of Venezuela end of 2026? | harga: Yes 86% / No 14% | tutup 16 hari | likuiditas $138,286 | https://polymarket.com/event/venezuela-leader-end-of-2026
+- Will Bitcoin dip to $42,500 in December? | harga: Yes 82% / No 18% | tutup 16 hari | likuiditas $62,500 | https://polymarket.com/event/what-price-will-bitcoin-hit-in-december-2026
+- Will Ethereum dip to $1,000 by December 31, 2026? | harga: Yes 12% / No 88% | tutup 16 hari | likuiditas $72,372 | https://polymarket.com/event/what-price-will-ethereum-hit-before-2027
+- Russia military action against an EU country by December 31, 2026? | harga: Yes 5% / No 95% | tutup 16 hari | likuiditas $203,432 | https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt
+- Will OpenAI have the best AI model at the end of December 2026? | harga: Yes 68% / No 32% | tutup 16 hari | likuiditas $22,825 | https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026
+- US strike on Cuba by December 31? | harga: Yes 8% / No 92% | tutup 16 hari | likuiditas $44,095 | https://polymarket.com/event/us-strike-on-cuba-by
+- Miguel Díaz-Canel out as leader of Cuba by December 31? | harga: Yes 8% / No 92% | tutup 16 hari | likuiditas $68,820 | https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30
+- Will the average Ornn B300 rental price in December 2026 be above $11.00? | harga: Yes 6% / No 94% | tutup 16 hari | likuiditas $40,421 | https://polymarket.com/event/b300-average-rental-price-in-december-2026
 
 ===== POSISI SIMULASI SAAT INI (kirim juga ini ke Claude) =====
-- [fade-favorit/F-329e93] Will Aleksandar Vučić be the next Prime Minister of Serbia? | beli No @ 31.7c | masuk 13 Oct 07:56 WIB | kini 99.0c | P/L +$21.21
-- [yes-premium/Y-528f27] Will Aleksandar Vučić be the next Prime Minister of Serbia? | beli No @ 32.9c | masuk 15 Oct 20:00 WIB | kini 99.0c | P/L +$20.12
-- [claude-A/A-1] US announces end of Iranian blockade by December 31, 2026? | beli No @ 61.4c | masuk 03 Nov 08:34 WIB | kini 95.9c | P/L +$5.62
-- [baseline-favorit/B-1] Will Pedro Sánchez be the next Prime Minister of Spain? | beli No @ 89.8c | masuk 07 Nov 08:29 WIB | kini 99.5c | P/L +$1.07
-- [fade-favorit/F-18b198] Will Pedro Sánchez be the next Prime Minister of Spain? | beli Yes @ 15.2c | masuk 16 Nov 14:00 WIB | kini 0.5c | P/L -$9.64
-- [baseline-favorit/B-1] Israel x Iran ceasefire continues through December 15? | beli Yes @ 89.5c | masuk 29 Nov 14:48 WIB | kini 99.5c | P/L +$1.11
-- [baseline-favorit/B-1] Jensen Huang announced resignation or removal again by December 31, 2026? | beli No @ 95.5c | masuk 03 Dec 04:50 WIB | kini 96.0c | P/L +$0.04
-- [fade-favorit/F-18b198] Israel x Iran ceasefire continues through December 15? | beli No @ 13.5c | masuk 03 Dec 04:50 WIB | kini 0.5c | P/L -$9.59
-- [baseline-favorit/B-1] Will Bitcoin dip to $15,000 by December 31, 2026? | beli No @ 96.0c | masuk 05 Dec 15:12 WIB | kini 99.2c | P/L +$0.34
-- [baseline-favorit/B-1] US announces end of Iranian blockade by December 31, 2026? | beli No @ 94.8c | masuk 10 Dec 21:42 WIB | kini 95.9c | P/L +$0.11
-- [baseline-favorit/B-1] Will Avengers: Doomsday be the top grossing movie of 2026? | beli No @ 63.1c | masuk 10 Dec 21:42 WIB | kini 88.1c | P/L +$3.97
-- [baseline-favorit/B-1] Will Bitcoin reach $60,000 in December? | beli No @ 92.7c | masuk 11 Dec 22:32 WIB | kini 94.8c | P/L +$0.23
-- [baseline-favorit/B-1] Russia military action against an EU country by December 31, 2026? | beli No @ 95.5c | masuk 11 Dec 22:32 WIB | kini 94.8c | P/L -$0.07
-- [baseline-favorit/B-1] NATO x Russia military clash by December 31, 2026? | beli No @ 94.5c | masuk 11 Dec 22:32 WIB | kini 95.8c | P/L +$0.13
+- [fade-favorit/F-329e93] Will Aleksandar Vučić be the next Prime Minister of Serbia? | beli No @ 31.7c | masuk 13 Oct 07:56 WIB | kini 99.0c | P/L +$21.23
+- [yes-premium/Y-528f27] Will Aleksandar Vučić be the next Prime Minister of Serbia? | beli No @ 32.9c | masuk 15 Oct 20:00 WIB | kini 99.0c | P/L +$20.14
+- [claude-A/A-1] US announces end of Iranian blockade by December 31, 2026? | beli No @ 61.4c | masuk 03 Nov 08:34 WIB | kini 95.6c | P/L +$5.57
+- [baseline-favorit/B-1] Will Pedro Sánchez be the next Prime Minister of Spain? | beli No @ 89.8c | masuk 07 Nov 08:29 WIB | kini 99.7c | P/L +$1.09
+- [fade-favorit/F-18b198] Will Pedro Sánchez be the next Prime Minister of Spain? | beli Yes @ 15.2c | masuk 16 Nov 14:00 WIB | kini 0.4c | P/L -$9.77
+- [baseline-favorit/B-1] Jensen Huang announced resignation or removal again by December 31, 2026? | beli No @ 95.5c | masuk 03 Dec 04:50 WIB | kini 95.0c | P/L -$0.05
+- [baseline-favorit/B-1] Will Bitcoin dip to $15,000 by December 31, 2026? | beli No @ 96.0c | masuk 05 Dec 15:12 WIB | kini 98.9c | P/L +$0.31
+- [baseline-favorit/B-1] US announces end of Iranian blockade by December 31, 2026? | beli No @ 94.8c | masuk 10 Dec 21:42 WIB | kini 95.6c | P/L +$0.08
+- [baseline-favorit/B-1] Will Avengers: Doomsday be the top grossing movie of 2026? | beli No @ 63.1c | masuk 10 Dec 21:42 WIB | kini 95.2c | P/L +$5.08
+- [baseline-favorit/B-1] Will Bitcoin reach $60,000 in December? | beli No @ 92.7c | masuk 11 Dec 22:32 WIB | kini 95.9c | P/L +$0.35
+- [baseline-favorit/B-1] Russia military action against an EU country by December 31, 2026? | beli No @ 95.5c | masuk 11 Dec 22:32 WIB | kini 94.6c | P/L -$0.10
+- [baseline-favorit/B-1] NATO x Russia military clash by December 31, 2026? | beli No @ 94.5c | masuk 11 Dec 22:32 WIB | kini 95.7c | P/L +$0.12
 - [claude-A/A-1] US announces end of Iranian blockade by January 31, 2027? | beli No @ 85.5c | masuk 11 Dec 22:32 WIB | kini 87.5c | P/L +$0.23
-- [fade-favorit/F-18b198] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | beli No @ 9.5c | masuk 11 Dec 22:32 WIB | kini 15.0c | P/L +$5.84
-- [baseline-favorit/B-1] AI bubble burst in 2026? | beli No @ 51.6c | masuk 13 Dec 20:43 WIB | kini 7.0c | P/L -$8.64
-- [fade-favorit/F-18b198] Bank of England increases interest rates by 25 bps after December 2026 meeting? | beli No @ 23.0c | masuk 14 Dec 21:40 WIB | kini 15.0c | P/L -$3.48
-Selesai: 94 posisi, menang 43.
+- [fade-favorit/F-18b198] Will "Avengers: Doomsday" Opening Weekend Box Office be at least 400m? | beli No @ 9.5c | masuk 11 Dec 22:32 WIB | kini 40.6c | P/L +$32.74
+- [fade-favorit/F-18b198] Bank of England increases interest rates by 25 bps after December 2026 meeting? | beli No @ 23.0c | masuk 14 Dec 21:40 WIB | kini 25.0c | P/L +$0.87
+- [baseline-favorit/B-1] Will Nicolás Maduro be the leader of Venezuela end of 2026? | beli Yes @ 86.8c | masuk 16 Dec 18:51 WIB | kini 85.8c | P/L -$0.12
+- [baseline-favorit/B-1] Will Ethereum dip to $1,000 by December 31, 2026? | beli No @ 88.8c | masuk 16 Dec 18:51 WIB | kini 87.8c | P/L -$0.11
+Selesai: 97 posisi, menang 44.
